@@ -26,6 +26,10 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+!data/processed/hourly_consumption_with_tariff.csv
+!data/processed/daily_consumption_cost_complete.csv
+!data/processed/hourly_electricity_tariff_illustrative.csv
+
 # Generated results
 results/figures/*
 results/tables/*

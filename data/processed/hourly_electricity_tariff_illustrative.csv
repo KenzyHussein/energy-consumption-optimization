@@ -1,0 +1,25 @@
+hour,time_label,tariff_period,price_eur_per_kwh,currency,unit,effective_from,source,schedule_note
+0,00:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+1,01:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+2,02:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+3,03:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+4,04:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+5,05:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+6,06:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+7,07:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+8,08:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+9,09:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+10,10:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+11,11:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+12,12:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+13,13:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+14,14:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+15,15:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+16,16:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+17,17:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+18,18:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+19,19:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+20,20:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+21,21:00,peak,0.2142,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+22,22:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
+23,23:00,off_peak,0.1589,EUR,EUR/kWh,2026-08-01,EDF Tarif Bleu - Option Heures Pleines/Heures Creuses,Illustrative 8-hour overnight allocation; actual off-peak hours are assigned by Enedis and vary by meter
